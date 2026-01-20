@@ -1,0 +1,4 @@
+google-adk[a2a]
+uvicorn
+python-dotenv
+# Add any other dependencies your tools need

@@ -1,0 +1,7 @@
+[project]
+name = "a2a-agents-xfinity"
+version = "0.1.0"
+description = "A2A remote agents for billing module and even more features in the upcoming releases"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
